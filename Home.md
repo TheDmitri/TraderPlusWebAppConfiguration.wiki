@@ -7,8 +7,8 @@ The end goal of this project is to provide a efficient and easy solution for use
 As for developper, the goal of this project is to learn, improve and follow the good practice for developping a full stack application using the following tech stack:
 - Angular as Front end
 - Nestjs as Back end
+- Prisma as an ORM layer, interacting with the Supabase PostgreSQL database.
 - Supabase as Database and Authentification provider
-
 
 # Ressources 
 
